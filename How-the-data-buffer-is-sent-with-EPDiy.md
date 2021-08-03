@@ -1,6 +1,6 @@
 It is sent line-by-line from two DMA buffers, where one is filled again while the other is sent. The I2S peripheral operates in LCD mode that allows this parallel sending.
 
-In the current version is sent over a 8 data-lines bus, like we can see in i2s_data_bus.c
+In the current version is sent over a 8 data-lines bus, like we can see in [i2s_data_bus.c](https://github.com/vroland/epdiy/blob/master/src/epd_driver/i2s_data_bus.c)
 
 ```c
 void i2s_bus_init(i2s_bus_config *cfg) {
