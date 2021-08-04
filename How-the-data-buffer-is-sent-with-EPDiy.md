@@ -14,3 +14,9 @@ void i2s_bus_init(i2s_bus_config *cfg) {
 This page will be dedicated to analyze if it's possible to initialize there a bus with 16 GPIOS and most important in what order that should be. Notice that the order in the I2S_GPIO_BUS array is not linear.
 
 To be continued...
+
+### Research questions
+
+[https://www.esp32.com/viewtopic.php?f=13&t=22469](Possible to use I2S to have a 16 bit data bus) - Question in esp32 Forum
+
+Answer: Yes is possible. But no hints about the ordering logic of the BUS Array.
