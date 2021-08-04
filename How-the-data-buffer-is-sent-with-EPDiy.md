@@ -17,6 +17,6 @@ To be continued...
 
 ### Research questions
 
-[https://www.esp32.com/viewtopic.php?f=13&t=22469](Possible to use I2S to have a 16 bit data bus) - Question in esp32 Forum
+[Possible to use I2S to have a 16 bit data bus](https://www.esp32.com/viewtopic.php?f=13&t=22469) - Question in esp32 Forum
 
 Answer: Yes is possible. But no hints about the ordering logic of the BUS Array.
