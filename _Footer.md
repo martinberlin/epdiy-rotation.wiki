@@ -1,1 +1,1 @@
-EPDiy-S2 official Wiki | Sponsored and financed by [CALE.es](https://cale.es)
+EPDiy-S2 official Wiki | Sponsored and financed by [CALE.es](https://cale.es) | Related ESP-IDF eink component [Cale-idf](https://github.com/martinberlin/cale-idf/)
