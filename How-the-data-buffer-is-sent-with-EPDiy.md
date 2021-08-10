@@ -27,3 +27,16 @@ Or it will be better to stick with good old ESP32 and just find a way to drive t
 Answer from [vroland](https://github.com/vroland):
 You can have a look at the schematic, to see if you get 8 more output-capable pins freed up. If so, I'd stick with the ESP32 if you want the easier route. But getting more free pins may not be possible without significant compromise to performance.
 Further research: I don't find more than 2 output capable GPIOs free at the moment to allocate a bus that is 8 bits bigger. Unless I'm missing something, this won't be possible to do with existing EPDiy board, unless there is a way to use a shift register but that slow things down. Precisaly when this eink displays have a 16 bits buffer since the amount of data to be sent is considerably bigger than on older epapers (Specially color Einks, that have 16x16x16 RGB possibilities per pixel - 4096 colors)
+
+**Q:** About this new [Goodisplay DES Technology](https://goodereader.com/blog/e-paper/des-display-electronic-slurry-is-next-generation-e-paper), how do they can achieve 4096 color combination?
+
+![DES color eink Good display](https://pbs.twimg.com/media/E8P0ndpWEAA3qgu?format=jpg&name=small) 
+Every pixel consist of a Red, Green and Blue cell, that have 16 levels of Gray: 4 bits per color.
+16 bits per pixel. This eink cells are between the Color filter and the white background, so you can reduce what light reflects on each color. 
+**For example:**
+Full white: R: 0  G: 0 B: 0  All epaper cells stay unactive, they let full light pass and reflect on the background.
+All red  : R: 0  G: 16 B: 16 Only Red light reflects, others are opaque, and do not reglect green/blue.
+Black    : R: 16 G: 16 B: 16 All 3 colors are turned down since the epaper in between turns black. 
+Yellow   : R: 0  G: 0  B: 16 Only blue is suppressed, so we see only a strong mix of Red/Green.
+
+All this is my theory after inspecting this with a microscope. Is still not completely clear how it's done since obviously if to make Red, you need to add two black cells to GB, then you will have kind of dark red. But it's not really like this, since the background is white, and you still will see red zooming out on the macro view.
