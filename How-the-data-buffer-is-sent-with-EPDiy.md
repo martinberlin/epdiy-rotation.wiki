@@ -44,7 +44,7 @@ Red  Green Blue
 0000 0000  0000
 ```
 
-All red  : R: 0  G: 16 B: 16 Only Red light reflects, others are opaque, and do not reglect green/blue.
+All red  : R: 0  G: 16 B: 16 Only Red light reflects, others are opaque, and do not reflect green/blue.
 
 ```
 Red  Green Blue
