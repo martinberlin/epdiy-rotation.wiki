@@ -8,4 +8,4 @@
 
 ### Checks
 
-* Look at the tasks in epd_driver.c. They where designed to run in parallel on both esp32 cores, not sure how they interact on the single-core s2.
+* Look at the tasks in [render.c](https://github.com/vroland/epdiy/blob/master/src/epd_driver/render.c#L119). They where designed to run in parallel on both esp32 cores, not sure how they interact on the single-core s2.
