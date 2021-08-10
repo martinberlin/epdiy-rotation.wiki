@@ -53,7 +53,7 @@ Red  Green Blue
 0000 1111  1111
 ```
 
-Black    : R: 16 G: 16 B: 16 All 3 colors are turned off since the epaper in between turns black. You don't see full black as with the 2 color epaper, is kind of a very dark gray (As I can see on my color eink phone)
+Black    : R: 16 G: 16 B: 16 All 3 colors are turned off since the epaper in between turns black. You don't see full black as with the 2 color epaper, is kind of a very dark gray if you look with the microscope. But zooming out is black to the eye as I can see on my Hisense color epaper phone.
 
 Yellow   : R: 0  G: 0  B: 16 Only blue is suppressed, so we see only a strong mix of Red/Green.
 
