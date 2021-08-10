@@ -58,3 +58,11 @@ Black    : R: 16 G: 16 B: 16 All 3 colors are turned off since the epaper in bet
 Yellow   : R: 0  G: 0  B: 16 Only blue is suppressed, so we see only a strong mix of Red/Green.
 
 All this is my theory after inspecting this with a microscope. Is still not completely clear how it's done since obviously if to make Red, you need to add two black cells to GB, then you will have kind of dark red. But it's not really like this, since the background is white, and you still will see red zooming out on the macro view.
+
+### Further research links
+
+[ESP-IDF peripherals: I2S on ESP32](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/i2s.html)
+
+[I2S on the S2](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s2/api-reference/peripherals/i2s.html)
+
+[I2S LCD Transmission mode: PDF tech specs](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf#camlcdctrl)
