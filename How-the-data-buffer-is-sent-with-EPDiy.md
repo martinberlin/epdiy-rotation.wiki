@@ -33,7 +33,7 @@ Further research: I don't find more than 2 output capable GPIOs free at the mome
 ![DES color eink Good display](https://pbs.twimg.com/media/E8P0ndpWEAA3qgu?format=jpg&name=small) 
 
 Every pixel consist of a Red, Green and Blue cell, that have 16 levels of Gray: 4 bits per color.
-16 bits per pixel. This eink cells are between the Color filter and the white background, so you can reduce what light reflects on each color. 
+16 bits per pixel. This eink cells are between the Color filter and the white background, so you can reduce what amount of light reflects on each color. 
 
 **For example:**
 
