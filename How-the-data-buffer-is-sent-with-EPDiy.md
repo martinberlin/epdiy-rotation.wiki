@@ -28,6 +28,8 @@ Answer from [vroland](https://github.com/vroland):
 You can have a look at the schematic, to see if you get 8 more output-capable pins freed up. If so, I'd stick with the ESP32 if you want the easier route. But getting more free pins may not be possible without significant compromise to performance.
 Further research: I don't find more than 2 output capable GPIOs free at the moment to allocate a bus that is 8 bits bigger. Unless I'm missing something, this won't be possible to do with existing EPDiy board, unless there is a way to use a shift register but that slow things down. Precisaly when this eink displays have a 16 bits buffer since the amount of data to be sent is considerably bigger than on older epapers (Specially color Einks, that have 16x16x16 RGB possibilities per pixel - 4096 colors)
 
+### DES epaper technology
+
 **Q:** About this new [Goodisplay DES Technology](https://goodereader.com/blog/e-paper/des-display-electronic-slurry-is-next-generation-e-paper), how do they can achieve 4096 color combination?
 
 ![DES color eink Good display](https://pbs.twimg.com/media/E8P0ndpWEAA3qgu?format=jpg&name=small) 
