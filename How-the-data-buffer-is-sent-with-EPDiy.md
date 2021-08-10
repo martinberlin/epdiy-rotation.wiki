@@ -66,3 +66,5 @@ All this is my theory after inspecting this with a microscope. Is still not comp
 [I2S on the S2](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s2/api-reference/peripherals/i2s.html)
 
 [I2S LCD Transmission mode: PDF tech specs](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf#camlcdctrl)
+
+[DMA example in a C Firmware: Same principle as EPDiy](https://github.com/csloz/ESP32-RGB64x32MatrixPanel-I2S-DMA)
