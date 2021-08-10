@@ -35,11 +35,21 @@ Further research: I don't find more than 2 output capable GPIOs free at the mome
 Every pixel consist of a Red, Green and Blue cell, that have 16 levels of Gray: 4 bits per color.
 16 bits per pixel. This eink cells are between the Color filter and the white background, so you can reduce what amount of light reflects on each color. 
 
-**For example:**
+**As an example, being 0 transparent and 16 full black (Also opaque to light)**
 
 Full white: R: 0  G: 0 B: 0  All epaper cells stay unactive, they let full light pass and reflect on the background.
 
+```
+Red  Green Blue
+0000 0000  0000
+```
+
 All red  : R: 0  G: 16 B: 16 Only Red light reflects, others are opaque, and do not reglect green/blue.
+
+```
+Red  Green Blue
+0000 1111  1111
+```
 
 Black    : R: 16 G: 16 B: 16 All 3 colors are turned down since the epaper in between turns black. 
 
