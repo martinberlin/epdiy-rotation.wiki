@@ -20,11 +20,11 @@ This page will be dedicated to analyze if it's possible to initialize there a bu
 
 As we discovered in our first tests updating the I2S1 to I2S0 in all references on **i2s_data_bus.c** it does not work. 
 
->True 8 bit mode
 >I2S0 does not have a true 8 bit mode. Even if you do only need 8 bits of bus-width the data samples provided in memory must still have a width of 16 bit. The upper 8 bits are simply ignored.
+
 >ISS1 on the other hand has a true 8 bit mode. Samples must not be extended to 16 bit.
 
-Source [TobleMiner/esp_i2s_parallel](https://github.com/TobleMiner/esp_i2s_parallel#i2s0-vs-i2s1)
+Source [TobleMiner/esp_i2s_parallel](https://github.com/TobleMiner/esp_i2s_parallel#i2s0-vs-i2s1). That means that if we use the I2S0 on the ESP32 then we have to do the data sampling always in 16-bit in memory and the upper 8 bits part will be ignored. That will work if we would like to use I2S0 on ESP32-S2 but to try with existing EPDiy then it will take double space in the PSRAM. 
 
 To be continued...
 
