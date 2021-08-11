@@ -24,7 +24,7 @@ As we discovered in our first tests updating the I2S1 to I2S0 in all references 
 
 >I2S1 on the other hand has a true 8 bit mode. Samples must not be extended to 16 bit.
 
-Source [TobleMiner/esp_i2s_parallel](https://github.com/TobleMiner/esp_i2s_parallel#i2s0-vs-i2s1). That means that if we use the I2S0 on the ESP32 then we have to do the data sampling always in 16-bit in memory and the upper 8 bits part will be ignored. That will work if we would like to use I2S0 on ESP32-S2 but to try with existing EPDiy then it will take double space in the PSRAM. 
+Source [TobleMiner/esp_i2s_parallel](https://github.com/TobleMiner/esp_i2s_parallel#i2s0-vs-i2s1). That means that if we use the I2S0 on the ESP32 then we have to do the data sampling always in 16-bit in memory and the upper 8 bits part will be ignored.
 
 To be continued...
 
