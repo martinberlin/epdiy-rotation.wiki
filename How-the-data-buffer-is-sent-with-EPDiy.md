@@ -16,6 +16,16 @@ void i2s_bus_init(i2s_bus_config *cfg) {
 
 This page will be dedicated to analyze if it's possible to initialize there a bus with 16 GPIOS and most important in what order that should be. Notice that the order in the I2S_GPIO_BUS array is not linear.
 
+### Key differences between I2S0 and I2S1 in ESP32
+
+As we discovered in our first tests updating the I2S1 to I2S0 in all references on **i2s_data_bus.c** it does not work. 
+
+>True 8 bit mode
+>I2S0 does not have a true 8 bit mode. Even if you do only need 8 bits of bus-width the data samples provided in memory must still have a width of 16 bit. The upper 8 bits are simply ignored.
+>ISS1 on the other hand has a true 8 bit mode. Samples must not be extended to 16 bit.
+
+Source [TobleMiner/esp_i2s_parallel](https://github.com/TobleMiner/esp_i2s_parallel#i2s0-vs-i2s1)
+
 To be continued...
 
 ### Research questions
