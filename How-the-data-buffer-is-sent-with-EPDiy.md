@@ -36,7 +36,7 @@ Further research: I don't find more than 2 output capable GPIOs free at the mome
 
 ![DES color eink Good display](https://pbs.twimg.com/media/E8P0ndpWEAA3qgu?format=jpg&name=small) 
 
->Similar concept from eink.com that is called Kaleido. This seems to be what colorful epaper mobile phone such as Hisense A5 use:
+>Similar concept from eink.com that is called Kaleido (Ex: Hisense A5 mobile phone):
 ![Eink Kaleido](https://pbs.twimg.com/media/E7aO6tLX0AMC4PZ?format=jpg&name=small)
 
 
