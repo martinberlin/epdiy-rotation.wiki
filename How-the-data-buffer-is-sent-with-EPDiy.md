@@ -1,6 +1,7 @@
 It is sent line-by-line from two DMA buffers, where one is filled again while the other is sent. The I2S peripheral operates in LCD mode that allows this parallel sending. 
 
 The I2S 'LCD Mode' basically means that pixel data can be sent straight from memory using the DMA controller. There is no real full documentation that explains step by step how to do this, but there is some [example Firmware](#further-research-links).
+The DMA controller allows for streaming sample data without requiring the CPU to copy each data sample.
 
 In the current version is sent over a 8 data-lines bus, like we can see in [i2s_data_bus.c](https://github.com/vroland/epdiy/blob/master/src/epd_driver/i2s_data_bus.c)
 
