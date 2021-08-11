@@ -36,7 +36,9 @@ Further research: I don't find more than 2 output capable GPIOs free at the mome
 
 ![DES color eink Good display](https://pbs.twimg.com/media/E8P0ndpWEAA3qgu?format=jpg&name=small) 
 
+>Similar concept from eink.com that is called Kaleido. This seems to be what colorful epaper mobile phone such as Hisense A5 use:
 ![Eink Kaleido](https://pbs.twimg.com/media/E7aO6tLX0AMC4PZ?format=jpg&name=small)
+
 
 Every pixel consist of a Red, Green and Blue color filter on the top of 3 eink cells per pixel, that have 16 levels of Gray: 4 bits per color.
 16 bits per pixel. This eink cells are between the Color filter and the white background, so you can reduce what amount of light reflects on each color. 
