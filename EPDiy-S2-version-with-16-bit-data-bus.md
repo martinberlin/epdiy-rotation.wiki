@@ -7,6 +7,23 @@
 3. Check and resolve the ordering using a Logic analyzer
 4. Research if it’s possible to extend PSRAM to at least 8Gb in S2
 
+#### 1st attempt
+
+![Pixelated dragon](https://pbs.twimg.com/media/E8klm01WQAAiC2g?format=jpg&name=small) 
+
+I still didn't had the chance to examine the data output with the logic analyzer. But this is already using I2S0 first I2S port to transmit the buffer data using LCD Mode.
+REF: https://github.com/martinberlin/epdiy-rotation/compare/develop...martinberlin:S2?expand=1
+
+In ESP32-S2 is still hanging in a loop with this output
+
+```
+I (43) boot.esp32s2: SPI Flash Size : 4MB
+W (48) boot.esp32s2: PRO CPU has been reset by WDT.
+W (53) boot.esp32s2: WDT reset info: PRO CPU PC=0x4004c421
+```
+
+Probably because parts of EPDiy where designed to use 2 Cores (See Checks below) 
+
 ### Checks
 
 * Look at the tasks in [render.c](https://github.com/vroland/epdiy/blob/master/src/epd_driver/render.c#L119). They where designed to run in parallel on both esp32 cores, not sure how they interact on the single-core s2.
