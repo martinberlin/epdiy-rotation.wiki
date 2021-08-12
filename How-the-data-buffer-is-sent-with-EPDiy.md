@@ -81,7 +81,7 @@ All this is my theory after inspecting this with a microscope. Is still not comp
 
 [ESP-IDF peripherals on Espressif web: I2S on ESP32](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/i2s.html)
 
-[ESP32 Technical reference: I2S section 6.6, page 120](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf#subsection.6.6)
+[ESP32 Technical reference: I2S section 6.6, page 120](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf#subsection.6.6) Also important to read section **12** I2S Controller, page 306.
 
 [I2S on the S2](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s2/api-reference/peripherals/i2s.html)
 
