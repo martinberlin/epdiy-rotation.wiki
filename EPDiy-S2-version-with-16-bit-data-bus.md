@@ -22,8 +22,10 @@ W (48) boot.esp32s2: PRO CPU has been reset by WDT.
 W (53) boot.esp32s2: WDT reset info: PRO CPU PC=0x4004c421
 ```
 
-Probably because parts of EPDiy where designed to use 2 Cores (See Checks below) 
+Probably because I've been fool enough to test with an S2-WROOM that has no PSRAM and external RAM is a requirement to run this ;)
 
-### Checks
+### Further research
 
 * Look at the tasks in [render.c](https://github.com/vroland/epdiy/blob/master/src/epd_driver/render.c#L119). They where designed to run in parallel on both esp32 cores, not sure how they interact on the single-core s2.
+
+Check the amazing work done on [https://github.com/willz1200/i2s_parallel_queued project to use I2S paralell with a 16-bit bus](https://github.com/willz1200/i2s_parallel_queued/blob/master/main/queued_i2s_parallel.c)
