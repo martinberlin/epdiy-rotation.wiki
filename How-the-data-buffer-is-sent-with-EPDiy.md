@@ -88,3 +88,5 @@ All this is my theory after inspecting this with a microscope. Is still not comp
 [I2S LCD Transmission mode: PDF tech specs](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf#camlcdctrl)
 
 [C Firmware example in RGB64x32MatrixPanel-I2S-DMA: Same principle as EPDiy](https://github.com/csloz/ESP32-RGB64x32MatrixPanel-I2S-DMA)
+
+[LCD with I2S 8 bit parallel](https://github.com/har-in-air/ESP32-LCD-I2S) very interesting project to research. Pioneers to do this!
