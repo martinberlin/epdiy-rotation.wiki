@@ -2,6 +2,10 @@ DES is the name of the full color epaper display, manufactured by Good Display, 
 
 ![DES 4096 color epaper](https://user-images.githubusercontent.com/2692928/129537982-d10f5339-c08b-43ba-9753-b0bd1044baa3.jpg)
 
+* **Test epaper:** 10.1" DES
+* **Resolution:** 2232 W * 1680 H
+* **Buffer size:** (2232*1680*12)/8 = 5624640 bytes aprox. 5.6 MB
+
 **Q:** About this new [Goodisplay DES Technology](https://goodereader.com/blog/e-paper/des-display-electronic-slurry-is-next-generation-e-paper), how do they can achieve 4096 color combination?
 
 ![DES color eink Good display](https://pbs.twimg.com/media/E8P0ndpWEAA3qgu?format=jpg&name=small) 
