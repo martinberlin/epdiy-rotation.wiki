@@ -4,7 +4,7 @@ DES is the name of the full color epaper display, manufactured by Good Display, 
 
 * **Test epaper:** 10.1" DES
 * **Resolution:** 2232 W * 1680 H
-* **Buffer size:** (2232 x 1680 x 12)/8 = 5624640 bytes aprox. 5.6 MB
+* **Buffer size:** (2232 x 1680 x 12)/8 = 5624640 bytes aprox. 5.6 MB check notes below about buffer.
 
 **Q:** About this new [Goodisplay DES Technology](https://goodereader.com/blog/e-paper/des-display-electronic-slurry-is-next-generation-e-paper), how do they can achieve 4096 color combination?
 
@@ -39,3 +39,18 @@ Black    : R: 16 G: 16 B: 16 All 3 colors are turned off since the epaper in bet
 Yellow   : R: 0  G: 0  B: 16 Only blue is suppressed, so we see only a strong mix of Red/Green.
 
 All this is my theory after inspecting this with a microscope. Is still not completely clear how it's done since obviously if to make Red, you need to add two black cells to GB, then you will have kind of dark red. But it's not really like this, since the background is white, and you still will see red zooming out on the macro view.
+
+### Alternative theory about the pixels / buffer
+
+Checking a video review of the book reader BOOX Nova 3 that uses a 7.8" Eink Kaleido technology, it comes with 2 difference resolutions:
+
+Black & White   : 1404 x 1872 (300 dpi)
+Color resolution:  468 x 624  (100 dpi)
+
+If that is the case with this epaper also, then we are calculating wrong the buffer size: 
+
+Buffer size: (2232 x 1680 x 12)/8 = 5624640 bytes 
+
+That will be if each pixel has the 3 RGB components. Now if it's the same as Kaleido, then the calculation will be different:
+
+**Buffer size:** (2232 x 1680 x 4)/8 = 624960 bytes  OR (468 x 624 x 12) /8 that gives of course the same buffer size that is aprox. 625Kb that is still big but sounds doable at good speed using 16 bit parallel communication.
