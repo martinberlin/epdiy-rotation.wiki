@@ -16,7 +16,7 @@ DES is the name of the full color epaper display, manufactured by Good Display, 
 
 
 Every pixel consist of a Red, Green and Blue color filter on the top of 3 eink cells per pixel, that have 16 levels of Gray: 4 bits per color.
-16 bits per pixel. This eink cells are between the Color filter and the white background, so you can reduce what amount of light reflects on each color. 
+**RGB444** 12 bits per pixel. This eink cells are between the Color filter and the white background, so you can reduce what amount of light reflects on each color. 
 
 **As an example, being 0 transparent and 16 full black (Also opaque to light)**
 
