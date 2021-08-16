@@ -1,5 +1,7 @@
 DES is the name of the full color epaper display, manufactured by Good Display, with 16 parallel data input lines that seem to respect the 40 pin standard that is used also by Eink.com
 
+![DES 4096 color epaper](https://user-images.githubusercontent.com/2692928/129537982-d10f5339-c08b-43ba-9753-b0bd1044baa3.jpg)
+
 **Q:** About this new [Goodisplay DES Technology](https://goodereader.com/blog/e-paper/des-display-electronic-slurry-is-next-generation-e-paper), how do they can achieve 4096 color combination?
 
 ![DES color eink Good display](https://pbs.twimg.com/media/E8P0ndpWEAA3qgu?format=jpg&name=small) 
