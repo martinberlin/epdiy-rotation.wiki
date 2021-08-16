@@ -54,3 +54,5 @@ Buffer size: (2232 x 1680 x 12)/8 = 5624640 bytes
 That will be if each pixel has the 3 RGB components. Now if it's the same as Kaleido, then the calculation will be different:
 
 **Buffer size:** (2232 x 1680 x 4)/8 = 624960 bytes  OR (468 x 624 x 12) /8 that gives of course the same buffer size that is aprox. 625Kb that is still big but sounds doable at good speed using 16 bit parallel communication.
+
+Now what I still do not understand is how they switch from color mode to black/white mode if the color filter is always there. But it may well be that turning the pixel fully black that is how they do it, since independantly of what transparent color has on the top, no light will reflect and we will see black. Will test this as soon as the controller comes to update this page with the right details.
