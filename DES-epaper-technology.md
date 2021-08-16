@@ -44,7 +44,7 @@ All this is my theory after inspecting this with a microscope. Is still not comp
 
 ### Alternative theory about the pixels / buffer
 
-Checking a video review of the book reader BOOX Nova 3 that uses a 7.8" Eink Kaleido technology, it comes with 2 difference resolutions:
+Checking a video review of the book reader BOOX Nova 3 that uses a 7.8" Eink Kaleido technology, it comes with 2 different resolutions:
 
 Black & White   : 1404 x 1872 (300 dpi)
 Color resolution:  468 x 624  (100 dpi)
