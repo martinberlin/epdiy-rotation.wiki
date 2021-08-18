@@ -4,8 +4,7 @@ DES is the name of the full color epaper display, manufactured by Good Display, 
 
 * **Test epaper:** 10.1" DES
 * **Resolution:** 2232 W * 1680 H
-* **Buffer size:** (2232 x 1680 x 4)/8 = 624960 bytes
-    (Not 100% sure about this, check alternative size in notes below after Kaleido comparison)
+* **Buffer size:** (2232 x 1680 x 4)/8 = 624960 bytes. Not 100% sure about this, check alternative size in notes below after [Kaleido comparison](#alternative-theory-about-the-pixels--buffer).
 * **Controller:** [Fitipower EK79631](https://v4.cecdn.yun300.cn/100001_1909185148/EK79631%20rev%201.0.pdf)
 
 **Q:** About this new [Goodisplay DES Technology](https://goodereader.com/blog/e-paper/des-display-electronic-slurry-is-next-generation-e-paper), how do they can achieve 4096 color combination?
@@ -53,7 +52,7 @@ Color resolution:  468 x 624  (100 dpi)
 
 If that is the case with this epaper also, then we are calculating wrong the buffer size: 
 
-Buffer size: (2232 x 1680 x 12)/8 = 5624640 bytes 
+Buffer size: (2232 x 1680 x 12)/8 = 5624640 bytes (This is what I initially though)
 
 That will be if each pixel has the 3 RGB components. Now if it's the same as Kaleido, then the calculation will be different:
 
