@@ -1,4 +1,4 @@
-[**Branch:** S2](https://github.com/martinberlin/epdiy-rotation/tree/S2)
+[**Branch:** S2-v1](https://github.com/martinberlin/epdiy-rotation/tree/S2-v1)
 
 ## Goals
 
