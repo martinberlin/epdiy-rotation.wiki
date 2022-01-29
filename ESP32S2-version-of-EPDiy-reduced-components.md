@@ -4,6 +4,7 @@ The main goal is to use one core [S2-WROVER](https://www.espressif.com/sites/def
 1. Get rid of port expander
 2. Get rid of CH340 and use native USB
 3. Still have some GPIOs left for buttons / inputs
+4. As last important at this point, lower consumption since there will be less chips connected 
 
 Now let’s compare some facts about current EPDiy V6 design and the S2 proposal:
 Current V6 board offers 4 native GPIOs (one of them half usable, IO 14) and 8 additional configurable IOS through I/O expander PCA9555.
@@ -20,6 +21,6 @@ ESP32-S2 chip features **43 physical GPIO pads** (9 more than ESP32, [PDF](https
 
 Discounting 26-32 (6 pins) that gives us 37 pins that we could use.
 
-Pending to make the list about how many gpios we need in order to control the TPS65185RSLR “Power Management Specialized - PMIC” and receive input information from it (PWR_GOOD, TPS interrupt)
+Pending to make the list about how many gpios we need in order to control the TPS65185RSLR “Power Management Specialized - PMIC” and receive input information from it (PWR_GOOD, TPS interrupt) without the advantage of having a GPIO expander like PCA955.
 
 
