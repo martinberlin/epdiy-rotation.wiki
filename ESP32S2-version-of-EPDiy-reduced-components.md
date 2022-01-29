@@ -7,12 +7,12 @@ The main goal is to use one core [S2-WROVER](https://www.espressif.com/sites/def
 
 Now let’s compare some facts about current EPDiy V6 design and the S2 proposal:
 Current V6 board offers 4 native GPIOs (one of them half usable, IO 14) and 8 additional configurable IOS through I/O expander PCA9555.
-ESP32 has 34 IOs but we need to consider that from them: 
+ESP32 has **34 IOs** but we need to consider that from them: 
 
 * GPIO6-11 and GPIO16-17 are usually connected to the SPI flash and PSRAM integrated on the module and therefore should not be used for other purposes.
 * GPIO34-39 can only be set as input mode and do not have software-enabled pullup or pulldown functions (the case of 36 & 39 of current V6 design)
 
-ESP32-S2 chip features 43 physical GPIO pads (9 more than ESP32, [PDF](https://www.espressif.com/sites/default/files/documentation/esp32-s2_technical_reference_manual_en.pdf#iomuxgpio)) considering that:
+ESP32-S2 chip features **43 physical GPIO pads** (9 more than ESP32, [PDF](https://www.espressif.com/sites/default/files/documentation/esp32-s2_technical_reference_manual_en.pdf#iomuxgpio)) considering that:
 
 * Strapping pins: GPIO0, GPIO45 and GPIO46
 * SPI0/1: GPIO26-32 are usually used for SPI flash and PSRAM and not recommended for other uses
