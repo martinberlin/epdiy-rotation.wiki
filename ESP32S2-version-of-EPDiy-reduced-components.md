@@ -4,7 +4,7 @@ The main goal is to use one core [S2-WROVER](https://www.espressif.com/sites/def
 1. Get rid of port expander
 2. Get rid of CH340 and use native USB
 3. Still have some GPIOs left for buttons / inputs
-4. As last important at this point, lower consumption since there will be less chips connected 
+4. As last important at this point, lower consumption since there will be less chips connected and as2 has 1 core
 
 Now let’s compare some facts about current EPDiy V6 design and the S2 proposal:
 Current V6 board offers 4 native GPIOs (one of them half usable, IO 14) and 8 additional configurable IOS through I/O expander PCA9555.
