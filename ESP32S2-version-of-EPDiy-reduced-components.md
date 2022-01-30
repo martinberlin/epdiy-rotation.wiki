@@ -22,6 +22,7 @@ ESP32-S2 chip features **43 physical GPIO pads** (9 more than ESP32, [PDF](https
 * GPIO46 is fixed to pull-down and is input only.
 
 ![S2-Wrover pinup](https://user-images.githubusercontent.com/2692928/151690276-1434a80b-d5b8-4a8c-a208-3d2c835d9021.jpeg)
+
 Discounting 26-32 (6 pins), plus 2 that are not exposed externally, that gives us 35 pins that we could use.
 
 Pending to make the list about how many gpios we need in order to control the TPS65185RSLR “Power Management Specialized - PMIC” and receive input information from it (PWR_GOOD, TPS interrupt) without the advantage of having a GPIO expander like PCA955.
