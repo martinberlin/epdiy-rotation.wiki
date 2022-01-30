@@ -28,6 +28,6 @@ Discounting 26-32 (6 pins), plus 2 that are not exposed externally, that gives u
 Pending to make the list about how many gpios we need in order to control the TPS65185RSLR “Power Management Specialized - PMIC” and receive input information from it (PWR_GOOD, TPS interrupt) without the advantage of having a GPIO expander like PCA955.
 
 
-Other related links:
+### Other related links:
 
 [TI support about Eink PMIC](https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/1069458/tps65185-various-different-types-of-errors)
