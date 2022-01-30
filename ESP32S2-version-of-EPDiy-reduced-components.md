@@ -13,13 +13,16 @@ ESP32 has **34 IOs** but we need to consider that from them:
 * GPIO6-11 and GPIO16-17 are usually connected to the SPI flash and PSRAM integrated on the module and therefore should not be used for other purposes.
 * GPIO34-39 can only be set as input mode and do not have software-enabled pullup or pulldown functions (the case of 36 & 39 of current V6 design)
 
+Checking the exposed pins in the module we can count up to 20 usable GPIOs [esp32-wrover PDF](https://www.espressif.com/sites/default/files/documentation/esp32-wrover_datasheet_en.pdf)
+
 ESP32-S2 chip features **43 physical GPIO pads** (9 more than ESP32, [PDF](https://www.espressif.com/sites/default/files/documentation/esp32-s2_technical_reference_manual_en.pdf#iomuxgpio)) considering that:
 
 * Strapping pins: GPIO0, GPIO45 and GPIO46
 * SPI0/1: GPIO26-32 are usually used for SPI flash and PSRAM and not recommended for other uses
 * GPIO46 is fixed to pull-down and is input only.
 
-Discounting 26-32 (6 pins) that gives us 37 pins that we could use.
+![S2-Wrover pinup](https://user-images.githubusercontent.com/2692928/151690276-1434a80b-d5b8-4a8c-a208-3d2c835d9021.jpeg)
+Discounting 26-32 (6 pins), plus 2 that are not exposed externally, that gives us 35 pins that we could use.
 
 Pending to make the list about how many gpios we need in order to control the TPS65185RSLR “Power Management Specialized - PMIC” and receive input information from it (PWR_GOOD, TPS interrupt) without the advantage of having a GPIO expander like PCA955.
 
