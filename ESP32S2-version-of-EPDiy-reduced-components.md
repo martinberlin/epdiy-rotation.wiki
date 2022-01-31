@@ -30,3 +30,4 @@ Pending to make the list about how many gpios we need in order to control the TP
 ### Other related links:
 
 [TI support about Eink PMIC](https://e2e.ti.com/support/power-management-group/power-management/f/power-management-forum/1069458/tps65185-various-different-types-of-errors)
+[Using S2 native USB](https://blog.espressif.com/dfu-using-the-native-usb-on-esp32-s2-for-flashing-the-firmware-b2c4af3335f1)
